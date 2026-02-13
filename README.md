@@ -210,6 +210,6 @@ If you are interested in the architecture or a demo:
 
 - **Developer:** Ryhan Nalbert
 
-- [**LinkedIn:** ](https://www.linkedin.com/in/rnalbert/)
+- **LinkedIn:** [Ryhan Nalbert](https://www.linkedin.com/in/rnalbert/)
 
 - **Email:** ryhannalbert@gmail.com
